@@ -12,10 +12,15 @@ As part of the [human interface guidelines](https://developer.apple.com/ios/huma
 
 ***
 
-Sizes:
-Device or context
-iPhone 6s Plus, iPhone 6 Plus:	180px by 180px
-iPhone 6s, iPhone 6, iPhone SE:	120px by 120px
-iPad Pro:	167px by 167px
-iPad, iPad mini:	152px by 152px
-App Store:	1024px by 1024px
+**Sizes:**
+Device or context:
+- iPhone 6s Plus, iPhone 6 Plus:	
+180px by 180px
+- iPhone 6s, iPhone 6, iPhone SE:	
+120px by 120px
+- iPad Pro:
+167px by 167px
+- iPad, iPad mini:
+152px by 152px
+- App Store:
+1024px by 1024px
