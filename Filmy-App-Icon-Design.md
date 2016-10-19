@@ -10,10 +10,12 @@ As part of the [human interface guidelines](https://developer.apple.com/ios/huma
 - Test your icon against different wallpapers. 
 - Keep icon corners square. 
 
+***
+
 Sizes:
-Device or context	Icon size
-iPhone 6s Plus, iPhone 6 Plus	180px by 180px
-iPhone 6s, iPhone 6, iPhone SE	120px by 120px
-iPad Pro	167px by 167px
-iPad, iPad mini	152px by 152px
-App Store	1024px by 1024px
+Device or context
+iPhone 6s Plus, iPhone 6 Plus:	180px by 180px
+iPhone 6s, iPhone 6, iPhone SE:	120px by 120px
+iPad Pro:	167px by 167px
+iPad, iPad mini:	152px by 152px
+App Store:	1024px by 1024px
