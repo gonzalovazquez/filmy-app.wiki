@@ -29,3 +29,5 @@ Device or context:
 Initial Thoughts:
 
 Our logo has to match the overall design of the app which is **fun**, **cute** and **easy to use**. My idea was to use an old camera [old camera](http://photoconbrio.com/wp-content/uploads/2015/03/DSC_0219v1.jpg) and draw only the outline, like an stencil of it. 
+
+![](http://photoconbrio.com/wp-content/uploads/2015/03/DSC_0219v1.jpg)
